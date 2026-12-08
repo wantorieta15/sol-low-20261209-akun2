@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "SOL sweeps the $58.70 low one final time and bottoms at $58.35 as buyers defend $58.50 after losing the $60 level."
+ENTRY = "SOL sweeps the $58.70 low one final time and bottoms at $58.35 as buyers defend $58.50 with a capitulation wick after the $60 breakdown."
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or "/output"
